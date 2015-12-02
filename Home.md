@@ -3,13 +3,13 @@ Welcome to the World-of-LP wiki!
 To-do
 Ir marcando las cosas que están listas y poner (nombre) si estás realizando esa tarea
 
--Crear la lista de habilidades de cada tipo de personaje (Cristobal)
--Establecer el mapa
--Iniciar el juego poniendo todos de forma aleatoria.
--Establecer movimientos del jugador 
---flechas, tecla habilidades, tecla ataque, tecla items
--crear numero al azar de items y ponerlos en el mapa
--crear 5 tipos de monstruo y ponerlos en el mapa
+*Crear la lista de habilidades de cada tipo de personaje (Cristobal)
+*Establecer el mapa
+*Iniciar el juego poniendo todos de forma aleatoria.
+*Establecer movimientos del jugador 
+*-flechas, tecla habilidades, tecla ataque, tecla items
+*crear numero al azar de items y ponerlos en el mapa
+*crear 5 tipos de monstruo y ponerlos en el mapa
 --cuando ataque el monstruo puede usar una habilidad o atacar de forma aleatoria
 -establecer inventario inicial del personaje.
 -establecer que hace cada status
