@@ -4,7 +4,7 @@
 **Ir marcando las cosas que están listas y poner (nombre) si estás realizando esa tarea**
 
 * Crear la lista de habilidades de cada tipo de personaje (Cristobal)
-* Establecer el mapa
+* Establecer el mapa (Cristobal)
 * Iniciar el juego poniendo todos de forma aleatoria.
 * Establecer movimientos del jugador (flechas, tecla habilidades, tecla ataque, tecla items)
 * crear numero al azar de items y ponerlos en el mapa
